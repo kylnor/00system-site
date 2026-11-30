@@ -65,7 +65,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #E5
 .faq[open] .faq-ind::after{transform:rotate(0deg)}
 .faq[open] .faq-ind::before,.faq[open] .faq-ind::after{background:#E5482E}
 .faq p{margin:0;padding:0 38px 24px 0;font-size:16px;line-height:1.6;color:#A1A1AA;max-width:640px}
-@media (max-width:760px){.nav-links{display:none}}
+@media (max-width:760px){.nav-links a:not(.nav-gh){display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cursor{animation:none}.copy,.faq-ind::before,.faq-ind::after{transition:none}}
 </style>
 </head>
@@ -83,7 +83,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #E5
 <a href="#zero">Zero</a>
 <a href="#lab">Lab</a>
 <a href="https://github.com/kylnor/00system#readme">Docs</a>
-<a href="https://github.com/kylnor/00system">GitHub</a>
+<a class="nav-gh" href="https://github.com/kylnor/00system">GitHub</a>
 </nav>
 <a class="btn" href="#get-started">Install</a>
 </div>
