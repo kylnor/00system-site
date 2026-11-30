@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>00system marketing site</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0;background:#0C0D0F}
+html{scroll-behavior:smooth}
+a{color:#F4F4F2}a:hover{color:#FFFFFF}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #E5482E;outline-offset:2px}
+.paper a:focus-visible,.paper summary:focus-visible{outline-color:#D9381E}
+.mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+.label{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;line-height:16px;letter-spacing:0.08em;text-transform:uppercase;color:#A1A1AA;margin:0;font-weight:500}
+.paper .label{color:#52525B}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{font-size:14px;color:#A1A1AA;text-decoration:none;padding:12px 0}
+.nav-links a:hover{color:#F4F4F2}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:40px;padding:0 16px;border-radius:4px;background:#F4F4F2;color:#0C0D0F;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#FFFFFF;color:#0C0D0F}
+.lnk{color:#F4F4F2;font-size:15px;font-weight:500;text-decoration:underline;text-decoration-color:#52525B;text-underline-offset:5px;text-decoration-thickness:1px}
+.lnk:hover{text-decoration-color:#E5482E}
+.cmd{display:flex;align-items:stretch;min-width:0;background:#111214;border:1px solid #2A2B30;border-radius:4px;color:#F4F4F2}
+.cmd-line{flex:1 1 auto;min-width:0;overflow-x:auto;white-space:nowrap;padding:14px 16px;font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;line-height:20px}
+.cmd-line code{font-family:inherit}
+.usd{color:#E5482E;margin-right:1ch;user-select:none}
+.copy{flex:0 0 auto;min-width:84px;min-height:48px;padding:0 14px;background:transparent;border:0;border-left:1px solid #2A2B30;border-radius:0 3px 3px 0;color:#A1A1AA;font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;transition:color 150ms,background 150ms}
+.copy:hover{color:#F4F4F2;background:#18191C}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid #2A2B30;border-radius:4px;background:#111214;font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:18px;color:#F4F4F2;white-space:nowrap}
+.dot{width:6px;height:6px;background:#E5482E;border-radius:50%;flex:0 0 auto}
+.pill{display:inline-flex;align-items:center;padding:8px 14px;border:1px solid #2A2B30;border-radius:999px;font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:18px;color:#F4F4F2;white-space:nowrap}
+.tl{white-space:nowrap;min-height:26px;line-height:26px}
+.cursor{display:inline-block;width:8px;height:16px;margin-left:2px;background:#F4F4F2;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.faq{border-bottom:1px solid #26272B}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;cursor:pointer;list-style:none;font-size:18px;font-weight:500;line-height:1.35;color:#F4F4F2}
+.faq summary::-webkit-details-marker{display:none}
+.faq-ind{position:relative;width:14px;height:14px;flex:0 0 auto}
+.faq-ind::before,.faq-ind::after{content:"";position:absolute;background:#A1A1AA;left:0;top:6.5px;width:14px;height:1px;transition:transform 150ms}
+.faq-ind::after{transform:rotate(90deg)}
+.faq[open] .faq-ind::after{transform:rotate(0deg)}
+.faq[open] .faq-ind::before,.faq[open] .faq-ind::after{background:#E5482E}
+.faq p{margin:0;padding:0 38px 24px 0;font-size:16px;line-height:1.6;color:#A1A1AA;max-width:640px}
+@media (max-width:760px){.nav-links{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cursor{animation:none}.copy,.faq-ind::before,.faq-ind::after{transition:none}}
+</style>
+</helmet>
+<div id="top" style="background: #0C0D0F; color: #F4F4F2; font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden">
+
+<header style="border-bottom: 1px solid #26272B">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px); min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="#top" aria-label="00system home" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #F4F4F2">
+<img src="./assets/1cb242cda034fae69705d1db5187defe.svg" alt="" width="32" height="32" style="width: 32px; height: 32px; display: block">
+<span style="font-size: 21px; letter-spacing: -0.035em; font-feature-settings: 'tnum' 1, 'zero' 1; line-height: 1"><span style="font-weight: 700">00</span><span style="font-weight: 400; opacity: 0.88">system</span></span>
+</a>
+<nav aria-label="Primary" class="nav-links">
+<a href="#memory">Memory</a>
+<a href="#zero">Zero</a>
+<a href="#lab">Lab</a>
+<a href="https://github.com/kylnor/00system#readme">Docs</a>
+<a href="https://github.com/kylnor/00system">GitHub</a>
+</nav>
+<a class="btn" href="#get-started">Install</a>
+</div>
+</header>
+
+<main>
+
+<section aria-labelledby="hero-h" style="border-bottom: 1px solid #26272B">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(56px, 9vw, 112px) clamp(20px, 5vw, 48px) clamp(64px, 9vw, 120px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: clamp(40px, 6vw, 72px); align-items: center">
+<div style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+<p class="label">Double Zero System · Local-first · MIT</p>
+<h1 id="hero-h" style="margin: 0; font-size: clamp(40px, 5.6vw, 68px); line-height: 1.03; letter-spacing: -0.035em; font-weight: 600; text-wrap: balance">Start a fresh AI session <span style="color: #E5482E">without starting over.</span></h1>
+<p style="margin: 0; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.55; color: #F4F4F2; max-width: 540px; text-wrap: pretty">00system gives Claude Code, Codex, and any MCP tool one shared memory: plain Markdown files on your own disk. No cloud account. No API keys. Nothing you can't open in a text editor.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; margin-top: 4px">
+<div class="cmd" style="flex: 1 1 300px; max-width: 400px">
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>npm install -g 00system</code></div>
+<button type="button" class="copy" onClick="{{ c.heroInstall.copy }}"><span aria-live="polite">{{ c.heroInstall.label }}</span></button>
+</div>
+<a class="lnk" href="https://github.com/kylnor/00system">Read the source</a>
+</div>
+</div>
+
+<div style="min-width: 0; background: #111214; border: 1px solid #2A2B30; border-radius: 4px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 18px; border-bottom: 1px solid #2A2B30">
+<p class="label">Terminal</p>
+<p class="label">New session</p>
+</div>
+<div class="mono" role="group" aria-label="Terminal demo: a new session loads its memory" style="padding: 20px 18px 24px; font-size: 13.5px; overflow-x: auto; color: #F4F4F2">
+<div class="tl"><span class="usd" aria-hidden="true">$</span><span>{{ typed1 }}</span><sc-if value="{{ cur1 }}" hint-placeholder-val="{{ false }}"><span class="cursor" aria-hidden="true"></span></sc-if></div>
+<div class="tl" style="opacity: {{ o2 }}"><span style="color: #A1A1AA; margin-right: 1ch">&gt;</span><span>{{ typed2 }}</span><sc-if value="{{ cur2 }}" hint-placeholder-val="{{ false }}"><span class="cursor" aria-hidden="true"></span></sc-if></div>
+<div class="tl" style="opacity: {{ o3 }}"><span style="margin-right: 1ch">✓</span><span style="display: inline-block; min-width: 25ch">crew/shared.md</span><span style="color: #A1A1AA">rules for every agent</span></div>
+<div class="tl" style="opacity: {{ o4 }}"><span style="margin-right: 1ch">✓</span><span style="display: inline-block; min-width: 25ch">crew/assistant/soul.md</span><span style="color: #A1A1AA">who it is</span></div>
+<div class="tl" style="opacity: {{ o5 }}"><span style="margin-right: 1ch">✓</span><span style="display: inline-block; min-width: 25ch">crew/assistant/voice.md</span><span style="color: #A1A1AA">how it talks</span></div>
+<div class="tl" style="opacity: {{ o6 }}"><span style="margin-right: 1ch">✓</span><span style="display: inline-block; min-width: 25ch">atlas/decisions/</span><span style="color: #A1A1AA">12 approved decisions</span></div>
+<div class="tl" style="opacity: {{ o7 }}; margin-top: 10px; font-weight: 700">Ready. Picked up where you left off.</div>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="problem-h" style="border-bottom: 1px solid #26272B">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 5vw, 48px); display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; align-items: center; gap: 16px"><p class="label">01 / The problem</p><div style="flex: 1; height: 1px; background: #26272B"></div></div>
+<h2 id="problem-h" style="margin: 0; font-size: clamp(30px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.028em; font-weight: 600; max-width: 760px; text-wrap: balance">Every new chat is a new hire on day one.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 32px 40px">
+<div style="border-top: 1px solid #26272B; padding-top: 20px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 19px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em">You re-explain your rules.</h3>
+<p style="margin: 0; color: #A1A1AA; line-height: 1.6">Same conventions, same preferences, every session, every tool.</p>
+</div>
+<div style="border-top: 1px solid #26272B; padding-top: 20px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 19px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em">Every tool remembers differently.</h3>
+<p style="margin: 0; color: #A1A1AA; line-height: 1.6">Claude's memory, Codex's memory, your notes app. None of them talk.</p>
+</div>
+<div style="border-top: 1px solid #26272B; padding-top: 20px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 19px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em">The fixes live on someone else's server.</h3>
+<p style="margin: 0; color: #A1A1AA; line-height: 1.6">Memory as a service means your working life in a database you can't read.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="memory" aria-labelledby="memory-h" style="border-bottom: 1px solid #26272B">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 5vw, 48px); display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; align-items: center; gap: 16px"><p class="label">02 / Memory</p><div style="flex: 1; height: 1px; background: #26272B"></div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: clamp(40px, 6vw, 72px); align-items: start">
+<div style="display: flex; flex-direction: column; gap: 24px; min-width: 0">
+<h2 id="memory-h" style="margin: 0; font-size: clamp(30px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.028em; font-weight: 600; text-wrap: balance">Your AI forgets. Your files don't.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 520px; text-wrap: pretty">00system keeps your agents' rules, identities, and decisions as plain Markdown in a folder you own. Every connected tool reads the same memory over MCP. The search index is SQLite and disposable. The files are the truth.</p>
+<div class="cmd" style="max-width: 440px; margin-top: 8px">
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>00system memory connect claude</code></div>
+<button type="button" class="copy" onClick="{{ c.memConnect.copy }}"><span aria-live="polite">{{ c.memConnect.label }}</span></button>
+</div>
+</div>
+<div style="min-width: 0; background: #111214; border: 1px solid #2A2B30; border-radius: 4px">
+<div style="padding: 12px 18px; border-bottom: 1px solid #2A2B30"><p class="label">The vault</p></div>
+<div class="mono" style="padding: 20px 18px 24px; font-size: 13.5px; overflow-x: auto; color: #F4F4F2">
+<div class="tl"><span style="display: inline-block; min-width: 26ch">vault/</span></div>
+<div class="tl"><span style="display: inline-block; min-width: 26ch">├── crew/</span></div>
+<div class="tl"><span style="display: inline-block; min-width: 26ch">│&nbsp;&nbsp;&nbsp;├── shared.md</span><span style="color: #A1A1AA">one rulebook every agent reads</span></div>
+<div class="tl"><span style="display: inline-block; min-width: 26ch">│&nbsp;&nbsp;&nbsp;└── assistant/</span></div>
+<div class="tl"><span style="display: inline-block; min-width: 26ch">│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── soul.md</span><span style="color: #A1A1AA">who it is</span></div>
+<div class="tl"><span style="display: inline-block; min-width: 26ch">│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── voice.md</span><span style="color: #A1A1AA">how it talks</span></div>
+<div class="tl"><span style="display: inline-block; min-width: 26ch">├── atlas/</span></div>
+<div class="tl"><span style="display: inline-block; min-width: 26ch">│&nbsp;&nbsp;&nbsp;└── decisions/</span><span style="color: #A1A1AA">approved, append-only, with history</span></div>
+<div class="tl"><span style="display: inline-block; min-width: 26ch">└── sources/</span></div>
+<div class="tl"><span style="display: inline-block; min-width: 26ch">&nbsp;&nbsp;&nbsp;&nbsp;└── events/2026/11/</span><span style="color: #A1A1AA">captured turns, opt-in</span></div>
+</div>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 32px 40px">
+<div style="border-top: 1px solid #26272B; padding-top: 18px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="font-size: 12px; color: #E5482E; letter-spacing: 0.04em">01</span>
+<h3 style="margin: 0; font-size: 17px; line-height: 1.35; font-weight: 600">One rulebook, every tool.</h3>
+<p style="margin: 0; font-size: 15px; color: #A1A1AA; line-height: 1.6"><span class="mono" style="font-size: 13.5px; color: #F4F4F2">crew/shared.md</span> loads into Claude Code, Codex, and Antigravity alike.</p>
+</div>
+<div style="border-top: 1px solid #26272B; padding-top: 18px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="font-size: 12px; color: #E5482E; letter-spacing: 0.04em">02</span>
+<h3 style="margin: 0; font-size: 17px; line-height: 1.35; font-weight: 600">Decisions that stay decided.</h3>
+<p style="margin: 0; font-size: 15px; color: #A1A1AA; line-height: 1.6">Approve a decision once. It is append-only, versioned, and cited back to you.</p>
+</div>
+<div style="border-top: 1px solid #26272B; padding-top: 18px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="font-size: 12px; color: #E5482E; letter-spacing: 0.04em">03</span>
+<h3 style="margin: 0; font-size: 17px; line-height: 1.35; font-weight: 600">Capture is opt-in.</h3>
+<p style="margin: 0; font-size: 15px; color: #A1A1AA; line-height: 1.6">Save prompts and replies locally only if you turn it on.</p>
+</div>
+<div style="border-top: 1px solid #26272B; padding-top: 18px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="font-size: 12px; color: #E5482E; letter-spacing: 0.04em">04</span>
+<h3 style="margin: 0; font-size: 17px; line-height: 1.35; font-weight: 600">Backups you can verify.</h3>
+<p style="margin: 0; font-size: 15px; color: #A1A1AA; line-height: 1.6">Snapshots ship with a SHA-256 manifest and restore only after they check out.</p>
+</div>
+</div>
+
+<div style="border: 1px solid #26272B; border-radius: 4px; padding: 16px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px">
+<p class="label" style="color: #F4F4F2">Works with</p>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 14px">
+<li class="label">Claude Code</li>
+<li class="label" aria-hidden="true">·</li>
+<li class="label">Codex</li>
+<li class="label" aria-hidden="true">·</li>
+<li class="label">Antigravity</li>
+<li class="label" aria-hidden="true">·</li>
+<li class="label">T3 Code</li>
+<li class="label" aria-hidden="true">·</li>
+<li class="label">Any MCP client</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="zero" class="paper" aria-labelledby="zero-h" style="background: #F6F5F0; color: #111214">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 9vw, 128px) clamp(20px, 5vw, 48px); display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; align-items: center; gap: 16px"><p class="label">03 / Zero</p><div style="flex: 1; height: 1px; background: #D5D3C9"></div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 24px clamp(40px, 6vw, 72px); align-items: end">
+<h2 id="zero-h" style="margin: 0; font-size: clamp(34px, 4.8vw, 60px); line-height: 1.04; letter-spacing: -0.032em; font-weight: 600; text-wrap: balance">Meet <span style="color: #D9381E">Zero.</span> He keeps the house.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 520px; text-wrap: pretty">Zero is the built-in household manager. He handles setup, repairs, and a daily round of the house. He does not do your project work, he does not flatter you, and he backs up the vault before he does anything you overruled him on.</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
+<figure style="margin: 0; background: #FCFBF8; border: 1px solid #D5D3C9; border-radius: 4px; padding: 0 22px 22px; display: flex; flex-direction: column; min-width: 0">
+<figcaption style="display: flex; justify-content: space-between; padding: 14px 0 12px; border-bottom: 1px solid #D9381E"><span class="label" style="color: #111214">Zero</span><span class="label">01</span></figcaption>
+<blockquote class="mono" style="margin: 0; padding: 20px 0 0; font-size: 13.5px; line-height: 1.7; color: #111214; flex: 1; overflow-wrap: anywhere">"Bad trade. Editing the template is free; backfilling 60 existing files will eat roughly 10% of your usage for a header tweak nobody queries. Leave the old files alone and apply it forward."</blockquote>
+</figure>
+<figure style="margin: 0; background: #FCFBF8; border: 1px solid #D5D3C9; border-radius: 4px; padding: 0 22px 22px; display: flex; flex-direction: column; min-width: 0">
+<figcaption style="display: flex; justify-content: space-between; padding: 14px 0 12px; border-bottom: 1px solid #D9381E"><span class="label" style="color: #111214">Zero</span><span class="label">02</span></figcaption>
+<blockquote class="mono" style="margin: 0; padding: 20px 0 0; font-size: 13.5px; line-height: 1.7; color: #111214; flex: 1; overflow-wrap: anywhere">"Morning rounds turned up two problems: atlas/now.md was hand-edited outside the system and sources/events/2026/11/e-abc.md is gone. Approve the new atlas/now.md or restore from yesterday's backup?"</blockquote>
+</figure>
+<figure style="margin: 0; background: #FCFBF8; border: 1px solid #D5D3C9; border-radius: 4px; padding: 0 22px 22px; display: flex; flex-direction: column; min-width: 0">
+<figcaption style="display: flex; justify-content: space-between; padding: 14px 0 12px; border-bottom: 1px solid #D9381E"><span class="label" style="color: #111214">Zero</span><span class="label">03</span></figcaption>
+<blockquote class="mono" style="margin: 0; padding: 20px 0 0; font-size: 13.5px; line-height: 1.7; color: #111214; flex: 1; overflow-wrap: anywhere">"Your house. Snapshot saved to backups/2026-11-29-pre-sweep. Running the rewrite now. Try not to ask me to put it back before lunch."</blockquote>
+</figure>
+</div>
+
+<div style="border-top: 1px solid #D5D3C9; padding-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 32px clamp(40px, 6vw, 72px); align-items: start">
+<div style="display: flex; flex-direction: column; gap: 14px; min-width: 0">
+<h3 style="margin: 0; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.2; letter-spacing: -0.02em; font-weight: 600">Rounds: zero tokens, every morning</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #111214; max-width: 520px">A plain Node check on an OS timer. No model, no API call. It catches outside edits, deleted files, and drifted identity files. When the house is clean, it adds zero bytes to your sessions.</p>
+</div>
+<div style="min-width: 0; background: #111214; border-radius: 4px; color: #F4F4F2">
+<div class="cmd" style="border-color: #111214; border-bottom-color: #2A2B30; border-radius: 4px 4px 0 0">
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>00system zero rounds</code></div>
+<button type="button" class="copy" onClick="{{ c.rounds.copy }}"><span aria-live="polite">{{ c.rounds.label }}</span></button>
+</div>
+<div class="mono" style="padding: 14px 16px 18px; font-size: 13.5px; overflow-x: auto">
+<div class="tl"><span style="display: inline-block; min-width: 9ch">exit 0</span><span style="color: #A1A1AA">clean</span></div>
+<div class="tl"><span style="display: inline-block; min-width: 9ch">exit 2</span><span style="color: #A1A1AA">drift found, report written</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="lab" aria-labelledby="lab-h" style="border-bottom: 1px solid #26272B">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 5vw, 48px); display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; align-items: center; gap: 16px"><p class="label">04 / Lab</p><div style="flex: 1; height: 1px; background: #26272B"></div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 24px clamp(40px, 6vw, 72px); align-items: end">
+<h2 id="lab-h" style="margin: 0; font-size: clamp(30px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.028em; font-weight: 600; text-wrap: balance">Open the sketchy repo. Not your laptop.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 520px; text-wrap: pretty">Before you npm install a stranger's code, or let your agent read a stranger's CLAUDE.md, run it through the Lab. It stages the code offline in a throwaway container, scans it read-only, and destroys everything when it's done.</p>
+</div>
+
+<div style="border: 1px solid #26272B; border-radius: 4px">
+<div style="padding: 12px 18px; border-bottom: 1px solid #26272B"><p class="label">Traps</p></div>
+<ul style="list-style: none; margin: 0; padding: 20px 18px 22px; display: flex; flex-wrap: wrap; gap: 10px">
+<li class="chip"><span class="dot" aria-hidden="true"></span>package.json scripts</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>.npmrc</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>.yarnrc.yml</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>.cargo/config.toml</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>setup.py</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>.devcontainer</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>.vscode/tasks.json</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>.git/config hooks</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>.envrc</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>CLAUDE.md</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>AGENTS.md</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>GEMINI.md</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>.mcp.json</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>invisible Unicode</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>zip-slip</li>
+<li class="chip"><span class="dot" aria-hidden="true"></span>archive bombs</li>
+</ul>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div class="cmd">
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>00system lab inspect https://github.com/someone/sketchy-repo</code></div>
+<button type="button" class="copy" onClick="{{ c.lab.copy }}"><span aria-live="polite">{{ c.lab.label }}</span></button>
+</div>
+<div style="border: 1px solid #26272B; border-radius: 4px; overflow: hidden">
+<div style="padding: 12px 18px; border-bottom: 1px solid #26272B"><p class="label">Verdict</p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 1px; background: #26272B">
+<div class="mono" style="background: #0C0D0F; padding: 22px 18px; display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 700; letter-spacing: 0.1em; color: #F4F4F2"><span aria-hidden="true" style="width: 8px; height: 8px; background: #F4F4F2"></span>CLEAN</div>
+<div class="mono" style="background: #0C0D0F; padding: 22px 18px; display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 700; letter-spacing: 0.1em; color: #A1A1AA"><span aria-hidden="true" style="width: 8px; height: 8px; background: #A1A1AA"></span>CAUTION</div>
+<div class="mono" style="background: #0C0D0F; padding: 22px 18px; display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 700; letter-spacing: 0.1em; color: #E5482E"><span aria-hidden="true" style="width: 8px; height: 8px; background: #E5482E"></span>HIGH RISK</div>
+</div>
+</div>
+<p style="margin: 4px 0 0; font-size: 14px; line-height: 1.6; color: #A1A1AA; max-width: 640px">Not proof against kernel zero-days. The Lab tells you that too. Review every HIGH RISK flag yourself.</p>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="voices-h" style="border-bottom: 1px solid #26272B">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 5vw, 48px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; align-items: center; gap: 16px"><p class="label">05 / Voices</p><div style="flex: 1; height: 1px; background: #26272B"></div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 24px clamp(40px, 6vw, 72px); align-items: end">
+<h2 id="voices-h" style="margin: 0; font-size: clamp(30px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.028em; font-weight: 600; text-wrap: balance">23 voices. Or write your own.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 520px; text-wrap: pretty">Pick how your agents talk. Every voice is a Markdown file you can read before you apply it, and edit after.</p>
+</div>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px">
+<li class="pill">Terse Operator</li>
+<li class="pill">Chief of Staff</li>
+<li class="pill">Witty Critic</li>
+<li class="pill">Dry Investigator</li>
+<li class="pill">Calm Guide</li>
+<li class="pill">Evidence Analyst</li>
+<li class="pill">Tactical Copilot</li>
+<li class="pill">Practical Mentor</li>
+<li class="pill" style="border-style: dashed; color: #A1A1AA">+15 more</li>
+</ul>
+<div class="cmd" style="max-width: 440px">
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>00system voices list --text</code></div>
+<button type="button" class="copy" onClick="{{ c.voices.copy }}"><span aria-live="polite">{{ c.voices.label }}</span></button>
+</div>
+</div>
+</section>
+
+<section aria-label="By the numbers" style="border-bottom: 1px solid #26272B">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px)">
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 1px; background: #26272B">
+<div style="background: #0C0D0F; padding: 40px 20px 36px; display: flex; flex-direction: column-reverse; gap: 10px"><dt class="label">LLM API keys</dt><dd style="margin: 0; font-size: clamp(44px, 5.4vw, 68px); line-height: 1; font-weight: 600; letter-spacing: -0.04em; font-variant-numeric: tabular-nums lining-nums">0</dd></div>
+<div style="background: #0C0D0F; padding: 40px 20px 36px; display: flex; flex-direction: column-reverse; gap: 10px"><dt class="label">Tokens for daily rounds</dt><dd style="margin: 0; font-size: clamp(44px, 5.4vw, 68px); line-height: 1; font-weight: 600; letter-spacing: -0.04em; font-variant-numeric: tabular-nums lining-nums">0</dd></div>
+<div style="background: #0C0D0F; padding: 40px 20px 36px; display: flex; flex-direction: column-reverse; gap: 10px"><dt class="label">Runtime dependencies</dt><dd style="margin: 0; font-size: clamp(44px, 5.4vw, 68px); line-height: 1; font-weight: 600; letter-spacing: -0.04em; font-variant-numeric: tabular-nums lining-nums">3</dd></div>
+<div style="background: #0C0D0F; padding: 40px 20px 36px; display: flex; flex-direction: column-reverse; gap: 10px"><dt class="label">Passing tests</dt><dd style="margin: 0; font-size: clamp(44px, 5.4vw, 68px); line-height: 1; font-weight: 600; letter-spacing: -0.04em; font-variant-numeric: tabular-nums lining-nums">44</dd></div>
+<div style="background: #0C0D0F; padding: 40px 20px 36px; display: flex; flex-direction: column-reverse; gap: 10px"><dt class="label">License</dt><dd style="margin: 0; font-size: clamp(44px, 5.4vw, 68px); line-height: 1; font-weight: 600; letter-spacing: -0.04em">MIT</dd></div>
+</dl>
+</div>
+</section>
+
+<section id="get-started" aria-labelledby="start-h" style="border-bottom: 1px solid #26272B">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 5vw, 48px); display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; align-items: center; gap: 16px"><p class="label">06 / Get started</p><div style="flex: 1; height: 1px; background: #26272B"></div></div>
+<h2 id="start-h" style="margin: 0; font-size: clamp(30px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.028em; font-weight: 600; max-width: 760px; text-wrap: balance">Three commands. Zero walks you through the rest.</h2>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
+<li style="min-width: 0; background: #111214; border: 1px solid #2A2B30; border-radius: 4px; padding: 22px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: baseline; gap: 12px"><span class="mono" style="font-size: 13px; color: #E5482E">1</span><h3 style="margin: 0; font-size: 19px; font-weight: 600; letter-spacing: -0.01em">Install.</h3></div>
+<div class="cmd" style="background: #0C0D0F">
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>npm install -g 00system</code></div>
+<button type="button" class="copy" onClick="{{ c.s1.copy }}"><span aria-live="polite">{{ c.s1.label }}</span></button>
+</div>
+</li>
+<li style="min-width: 0; background: #111214; border: 1px solid #2A2B30; border-radius: 4px; padding: 22px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: baseline; gap: 12px"><span class="mono" style="font-size: 13px; color: #E5482E">2</span><h3 style="margin: 0; font-size: 19px; font-weight: 600; letter-spacing: -0.01em">Meet Zero.</h3></div>
+<div class="cmd" style="background: #0C0D0F">
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>00system</code></div>
+<button type="button" class="copy" onClick="{{ c.s2.copy }}"><span aria-live="polite">{{ c.s2.label }}</span></button>
+</div>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #A1A1AA">Interactive setup: picks a vault location, a voice, and which tools to connect.</p>
+</li>
+<li style="min-width: 0; background: #111214; border: 1px solid #2A2B30; border-radius: 4px; padding: 22px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: baseline; gap: 12px"><span class="mono" style="font-size: 13px; color: #E5482E">3</span><h3 style="margin: 0; font-size: 19px; font-weight: 600; letter-spacing: -0.01em">Connect a tool.</h3></div>
+<div class="cmd" style="background: #0C0D0F">
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>00system memory connect claude</code></div>
+<button type="button" class="copy" onClick="{{ c.s3.copy }}"><span aria-live="polite">{{ c.s3.label }}</span></button>
+</div>
+</li>
+</ol>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #A1A1AA">Requires Node.js 22.13 or newer. Linux and macOS. The memory vault engine also runs on Windows.</p>
+</div>
+</section>
+
+<section aria-labelledby="faq-h" style="border-bottom: 1px solid #26272B">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 9vw, 120px) clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; gap: 32px clamp(40px, 6vw, 72px)">
+<div style="flex: 1 1 220px"><h2 id="faq-h" class="label">FAQ</h2></div>
+<div style="flex: 3 1 480px; min-width: 0; border-top: 1px solid #26272B">
+<details class="faq" open="{{ true }}">
+<summary><span>Is this a cloud service?</span><span class="faq-ind" aria-hidden="true"></span></summary>
+<p>No. The vault is a folder on your disk. There is no 00system account.</p>
+</details>
+<details class="faq">
+<summary><span>Does it need an API key?</span><span class="faq-ind" aria-hidden="true"></span></summary>
+<p>No. 00system never calls a model itself. Your AI tools read the vault over MCP the same way they read any other tool.</p>
+</details>
+<details class="faq">
+<summary><span>Where does my data go?</span><span class="faq-ind" aria-hidden="true"></span></summary>
+<p>Nowhere by default. Whatever your AI tool reads from the vault goes wherever that tool already sends your prompts. Backups go only where you point them.</p>
+</details>
+<details class="faq">
+<summary><span>Can I edit the memory by hand?</span><span class="faq-ind" aria-hidden="true"></span></summary>
+<p>Yes, it's Markdown. Zero's rounds will notice the edit and ask you to accept it, so nothing changes behind your back.</p>
+</details>
+<details class="faq">
+<summary><span>Why the name?</span><span class="faq-ind" aria-hidden="true"></span></summary>
+<p>Double zero: a fresh session that doesn't start from zero.</p>
+</details>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="cta-h">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(88px, 11vw, 152px) clamp(20px, 5vw, 48px); display: flex; flex-direction: column; align-items: center; gap: 36px; text-align: center">
+<h2 id="cta-h" style="margin: 0; font-size: clamp(34px, 5.2vw, 64px); line-height: 1.04; letter-spacing: -0.035em; font-weight: 600; max-width: 860px; text-wrap: balance">Stop re-introducing yourself to your tools.</h2>
+<div class="cmd" style="width: 100%; max-width: 400px; text-align: left">
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>npm install -g 00system</code></div>
+<button type="button" class="copy" onClick="{{ c.finalInstall.copy }}"><span aria-live="polite">{{ c.finalInstall.label }}</span></button>
+</div>
+<a class="lnk" href="https://github.com/kylnor/00system">Read the source on GitHub</a>
+</div>
+</section>
+
+</main>
+
+<footer style="border-top: 1px solid #26272B">
+<div style="max-width: 1200px; margin: 0 auto; padding: 36px clamp(20px, 5vw, 48px) 44px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px">
+<a href="#top" aria-label="00system, back to top" style="display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: #F4F4F2">
+<img src="./assets/1cb242cda034fae69705d1db5187defe.svg" alt="" width="24" height="24" style="width: 24px; height: 24px; display: block">
+<span style="font-size: 16px; letter-spacing: -0.035em; font-feature-settings: 'tnum' 1, 'zero' 1; line-height: 1"><span style="font-weight: 700">00</span><span style="font-weight: 400; opacity: 0.88">system</span></span>
+</a>
+<p style="margin: 0; font-size: 14px; color: #A1A1AA">MIT licensed. Built in the open.</p>
+<a class="lnk" style="font-size: 14px" href="https://github.com/kylnor/00system">GitHub</a>
+</div>
+<p class="label" style="text-transform: none; letter-spacing: 0.02em">00system · Double Zero System</p>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"animateHero":{"editor":"boolean","default":true},"$preview":{"width":1440,"height":7900}}'>
+class Component extends DCLogic {
+constructor(...args) {
+super(...args);
+this.state = Object.assign({}, this.state, { t: 9999, copied: null });
+}
+componentDidMount() {
+var animate = this.props.animateHero ?? true;
+var reduce = false;
+try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+if (!animate || reduce) return;
+this.setState({ t: 0 });
+this._timer = setInterval(() => {
+var t = this.state.t + 1;
+if (t >= 75) { clearInterval(this._timer); this._timer = null; t = 9999; }
+this.setState({ t: t });
+}, 80);
+}
+componentWillUnmount() {
+if (this._timer) clearInterval(this._timer);
+if (this._ct) clearTimeout(this._ct);
+}
+copy(id, text) {
+var done = () => {
+this.setState({ copied: id });
+clearTimeout(this._ct);
+this._ct = setTimeout(() => this.setState({ copied: null }), 1600);
+};
+var fallback = () => {
+try {
+var ta = document.createElement('textarea');
+ta.value = text;
+ta.setAttribute('readonly', '');
+ta.style.position = 'fixed';
+ta.style.opacity = '0';
+document.body.appendChild(ta);
+ta.select();
+var ok = document.execCommand('copy');
+document.body.removeChild(ta);
+if (ok) done();
+} catch (e) {}
+};
+try {
+if (navigator.clipboard && navigator.clipboard.writeText) {
+navigator.clipboard.writeText(text).then(done, fallback);
+} else {
+fallback();
+}
+} catch (e) { fallback(); }
+}
+renderVals() {
+var t = this.state.t;
+var cmds = {
+heroInstall: 'npm install -g 00system',
+memConnect: '00system memory connect claude',
+rounds: '00system zero rounds',
+lab: '00system lab inspect https://github.com/someone/sketchy-repo',
+voices: '00system voices list --text',
+s1: 'npm install -g 00system',
+s2: '00system',
+s3: '00system memory connect claude',
+finalInstall: 'npm install -g 00system'
+};
+var c = {};
+Object.keys(cmds).forEach((k) => {
+c[k] = {
+copy: () => this.copy(k, cmds[k]),
+label: this.state.copied === k ? 'Copied' : 'Copy'
+};
+});
+var clamp = (n, lo, hi) => Math.max(lo, Math.min(hi, n));
+var on = (at) => (t >= at ? '1' : '0');
+return {
+c: c,
+typed1: 'claude'.slice(0, clamp(t - 5, 0, 6)),
+typed2: 'orient()'.slice(0, clamp(t - 20, 0, 8)),
+cur1: t < 17,
+cur2: t >= 17 && t < 36,
+o2: on(17),
+o3: on(36),
+o4: on(43),
+o5: on(50),
+o6: on(57),
+o7: on(66)
+};
+}
+}
+</script>
+</body>
+</html>
