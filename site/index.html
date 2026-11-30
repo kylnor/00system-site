@@ -99,8 +99,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #E5
 <p style="margin: 0; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.55; color: #F4F4F2; max-width: 540px; text-wrap: pretty">00system gives Claude Code, Codex, and any MCP tool one shared memory: plain Markdown files on your own disk. No cloud account. No API keys. Nothing you can't open in a text editor.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; margin-top: 4px">
 <div class="cmd" style="flex: 1 1 300px; max-width: 400px">
-<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>npm install -g 00system</code></div>
-<button type="button" class="copy" data-copy="heroInstall"><span aria-live="polite">Copy</span></button>
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code id="cmd-heroInstall">npm install -g 00system</code></div>
+<button type="button" class="copy" data-copy="heroInstall" aria-describedby="cmd-heroInstall"><span aria-live="polite">Copy</span></button>
 </div>
 <a class="lnk" href="https://github.com/kylnor/00system">Read the source</a>
 </div>
@@ -155,8 +155,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #E5
 <h2 id="memory-h" style="margin: 0; font-size: clamp(30px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.028em; font-weight: 600; text-wrap: balance">Your AI forgets. Your files don't.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 520px; text-wrap: pretty">00system keeps your agents' rules, identities, and decisions as plain Markdown in a folder you own. Every connected tool reads the same memory over MCP. The search index is SQLite and disposable. The files are the truth.</p>
 <div class="cmd" style="max-width: 440px; margin-top: 8px">
-<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>00system memory connect claude</code></div>
-<button type="button" class="copy" data-copy="memConnect"><span aria-live="polite">Copy</span></button>
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code id="cmd-memConnect">00system memory connect claude</code></div>
+<button type="button" class="copy" data-copy="memConnect" aria-describedby="cmd-memConnect"><span aria-live="polite">Copy</span></button>
 </div>
 </div>
 <div style="min-width: 0; background: #111214; border: 1px solid #2A2B30; border-radius: 4px">
@@ -246,8 +246,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #E5
 </div>
 <div style="min-width: 0; background: #111214; border-radius: 4px; color: #F4F4F2">
 <div class="cmd" style="border-color: #111214; border-bottom-color: #2A2B30; border-radius: 4px 4px 0 0">
-<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>00system zero rounds</code></div>
-<button type="button" class="copy" data-copy="rounds"><span aria-live="polite">Copy</span></button>
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code id="cmd-rounds">00system zero rounds</code></div>
+<button type="button" class="copy" data-copy="rounds" aria-describedby="cmd-rounds"><span aria-live="polite">Copy</span></button>
 </div>
 <div class="mono" style="padding: 14px 16px 18px; font-size: 13.5px; overflow-x: auto">
 <div class="tl"><span style="display: inline-block; min-width: 9ch">exit 0</span><span style="color: #A1A1AA">clean</span></div>
@@ -290,8 +290,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #E5
 
 <div style="display: flex; flex-direction: column; gap: 16px">
 <div class="cmd">
-<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>00system lab inspect https://github.com/someone/sketchy-repo</code></div>
-<button type="button" class="copy" data-copy="lab"><span aria-live="polite">Copy</span></button>
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code id="cmd-lab">00system lab inspect https://github.com/kylnor/00system</code></div>
+<button type="button" class="copy" data-copy="lab" aria-describedby="cmd-lab"><span aria-live="polite">Copy</span></button>
 </div>
 <div style="border: 1px solid #26272B; border-radius: 4px; overflow: hidden">
 <div style="padding: 12px 18px; border-bottom: 1px solid #26272B"><p class="label">Verdict</p></div>
@@ -325,8 +325,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #E5
 <li class="pill" style="border-style: dashed; color: #A1A1AA">+15 more</li>
 </ul>
 <div class="cmd" style="max-width: 440px">
-<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>00system voices list --text</code></div>
-<button type="button" class="copy" data-copy="voices"><span aria-live="polite">Copy</span></button>
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code id="cmd-voices">00system voices list --text</code></div>
+<button type="button" class="copy" data-copy="voices" aria-describedby="cmd-voices"><span aria-live="polite">Copy</span></button>
 </div>
 </div>
 </section>
@@ -353,23 +353,23 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #E5
 <li style="min-width: 0; background: #111214; border: 1px solid #2A2B30; border-radius: 4px; padding: 22px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; align-items: baseline; gap: 12px"><span class="mono" style="font-size: 13px; color: #E5482E">1</span><h3 style="margin: 0; font-size: 19px; font-weight: 600; letter-spacing: -0.01em">Install.</h3></div>
 <div class="cmd" style="background: #0C0D0F">
-<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>npm install -g 00system</code></div>
-<button type="button" class="copy" data-copy="s1"><span aria-live="polite">Copy</span></button>
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code id="cmd-s1">npm install -g 00system</code></div>
+<button type="button" class="copy" data-copy="s1" aria-describedby="cmd-s1"><span aria-live="polite">Copy</span></button>
 </div>
 </li>
 <li style="min-width: 0; background: #111214; border: 1px solid #2A2B30; border-radius: 4px; padding: 22px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; align-items: baseline; gap: 12px"><span class="mono" style="font-size: 13px; color: #E5482E">2</span><h3 style="margin: 0; font-size: 19px; font-weight: 600; letter-spacing: -0.01em">Meet Zero.</h3></div>
 <div class="cmd" style="background: #0C0D0F">
-<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>00system</code></div>
-<button type="button" class="copy" data-copy="s2"><span aria-live="polite">Copy</span></button>
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code id="cmd-s2">00system</code></div>
+<button type="button" class="copy" data-copy="s2" aria-describedby="cmd-s2"><span aria-live="polite">Copy</span></button>
 </div>
 <p style="margin: 0; font-size: 14px; line-height: 1.55; color: #A1A1AA">Interactive setup: picks a vault location, a voice, and which tools to connect.</p>
 </li>
 <li style="min-width: 0; background: #111214; border: 1px solid #2A2B30; border-radius: 4px; padding: 22px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; align-items: baseline; gap: 12px"><span class="mono" style="font-size: 13px; color: #E5482E">3</span><h3 style="margin: 0; font-size: 19px; font-weight: 600; letter-spacing: -0.01em">Connect a tool.</h3></div>
 <div class="cmd" style="background: #0C0D0F">
-<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>00system memory connect claude</code></div>
-<button type="button" class="copy" data-copy="s3"><span aria-live="polite">Copy</span></button>
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code id="cmd-s3">00system memory connect claude</code></div>
+<button type="button" class="copy" data-copy="s3" aria-describedby="cmd-s3"><span aria-live="polite">Copy</span></button>
 </div>
 </li>
 </ol>
@@ -409,8 +409,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #E5
 <div style="max-width: 1200px; margin: 0 auto; padding: clamp(88px, 11vw, 152px) clamp(20px, 5vw, 48px); display: flex; flex-direction: column; align-items: center; gap: 36px; text-align: center">
 <h2 id="cta-h" style="margin: 0; font-size: clamp(34px, 5.2vw, 64px); line-height: 1.04; letter-spacing: -0.035em; font-weight: 600; max-width: 860px; text-wrap: balance">Stop re-introducing yourself to your tools.</h2>
 <div class="cmd" style="width: 100%; max-width: 400px; text-align: left">
-<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code>npm install -g 00system</code></div>
-<button type="button" class="copy" data-copy="finalInstall"><span aria-live="polite">Copy</span></button>
+<div class="cmd-line"><span class="usd" aria-hidden="true">$</span><code id="cmd-finalInstall">npm install -g 00system</code></div>
+<button type="button" class="copy" data-copy="finalInstall" aria-describedby="cmd-finalInstall"><span aria-live="polite">Copy</span></button>
 </div>
 <a class="lnk" href="https://github.com/kylnor/00system">Read the source on GitHub</a>
 </div>
@@ -441,27 +441,47 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #E5
   var copied = null;
   var timer = null;
   function setLabel(btn, text) { btn.firstElementChild.textContent = text; }
-  function done(btn) {
+  function flash(btn, text) {
     if (copied && copied !== btn) setLabel(copied, 'Copy');
     copied = btn;
-    setLabel(btn, 'Copied');
+    setLabel(btn, text);
     clearTimeout(timer);
     timer = setTimeout(function () { setLabel(btn, 'Copy'); copied = null; }, 1600);
   }
+  function done(btn) { flash(btn, 'Copied'); }
+  // Both clipboard paths refused: say so, and select the command for a manual copy.
+  function failed(btn) {
+    flash(btn, 'Copy failed');
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(btn.parentNode.querySelector('code'));
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } catch (e) {}
+  }
   function copy(btn, text) {
     var fallback = function () {
+      var prev = document.activeElement;
+      var ta = null;
+      var ok = false;
       try {
-        var ta = document.createElement('textarea');
+        ta = document.createElement('textarea');
         ta.value = text;
         ta.setAttribute('readonly', '');
+        ta.setAttribute('aria-hidden', 'true');
         ta.style.position = 'fixed';
         ta.style.opacity = '0';
         document.body.appendChild(ta);
         ta.select();
-        var ok = document.execCommand('copy');
-        document.body.removeChild(ta);
-        if (ok) done(btn);
-      } catch (e) {}
+        ok = document.execCommand('copy');
+      } catch (e) {
+        ok = false;
+      } finally {
+        if (ta && ta.parentNode) ta.parentNode.removeChild(ta);
+        if (prev && prev.focus) { try { prev.focus(); } catch (e) {} }
+      }
+      if (ok) done(btn); else failed(btn);
     };
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
